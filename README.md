@@ -22,3 +22,9 @@ cd project-name
 
 # install dependencies
 npm install   # or pip install -r requirements.txt
+
+* Find a way to connect my four booktracker apps?
+* Fable data
+* Goodreads data
+* StoryGraph data
+* Margins data
